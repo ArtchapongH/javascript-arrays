@@ -46,3 +46,30 @@ let isArray;
 let creditCardTypeOfBlindermann;
 let productQuantityOfJoannet;
 let totalPurchaseOfDary;
+
+//Q1
+isArray = Array.isArray(orders);
+
+//Q2
+creditCardTypeOfBlindermann = orders[2].creditCardType;
+
+//Q3
+orders[2].creditCardType = "visa";
+
+//Q4
+productQuantityOfJoannet = orders[3].productQuantity;
+
+//Q5
+totalPurchaseOfDary = orders[1].productPrice * orders[1].productQuantity ;
+
+//Q6
+orders.shift();
+
+//Q7
+console.log(isArray);
+console.log(creditCardTypeOfBlindermann);
+console.log(productQuantityOfJoannet);
+console.log(totalPurchaseOfDary);
+
+
+console.log(orders);
