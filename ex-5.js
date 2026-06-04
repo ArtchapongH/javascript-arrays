@@ -22,3 +22,5 @@ const employees = [
 ];
 
 // Start coding here
+const updateEmployees = employees.filter(emp => emp.name !== "Kody");
+console.log(updateEmployees);
